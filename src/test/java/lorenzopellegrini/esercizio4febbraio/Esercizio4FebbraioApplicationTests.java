@@ -79,7 +79,7 @@ class MenuConfigTest {
 
         Menu menu = menuConfig.menu();
 
-
+//s
         int numeroPizze = menu.getPizzas().size();
         int numeroDrinks = menu.getDrinks().size();
         int numeroToppings = menu.getToppings().size();
